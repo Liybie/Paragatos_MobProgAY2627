@@ -24,3 +24,13 @@ After adding the instructed code and fixing some errors and changing the screens
 
 Discussion 2.3
 Changed the code to dynamically be set the post in the /screens 
+
+Discussion 3.0
+
+During the adaptation of the new source code there are few changers and refractoring performed, Gladly VS code can refractor files automaticall and change the whole code entirely without any problem.
+
+Also I applied only link images on the profiles so the image is not heavily relian on the asset file helping me reduce the use of imges and reduce the cost of MB per file.
+
+Discussion 3.1 
+
+There are no other more problem encountered, after a few tweaks on the code and refractoring every file names on the intended names everything are functional after using “flutter pub get” and no problems are encountered after, and yes there are naming convention errors on the raw files distributed to us and it was easily fixed without any problem.
